@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Passmed High Yield</title>
+    <link>https://hazza6125.github.io/passmed-podcast/</link>
+    <description>Personal feed of Passmed podcasts</description>
+    <language>en-us</language>
+
+    <item>
+      <title>12 Surgery 03 Colorectal</title>
+      <enclosure url="https://www.dropbox.com/s/ypghzgc17gh0sceejm0t1/12-Surgery-03-Colorectal.mp3?dl=1" type="audio/mpeg"/>
+      <guid>episode1</guid>
+      <pubDate>Sun, 31 Aug 2025 10:00:00 GMT</pubDate>
+    </item>
+
+  </channel>
+</rss>
